@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<!-- saved from url=(0066)file:///C:/Users/user/Downloads/electrostatics_chapter1%20(1).html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 1: Introduction to Electrostatics</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', serif;
+            line-height: 1.8;
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 40px 60px;
+            background-color: #fafafa;
+            color: #222;
+        }
+        .header {
+            text-align: center;
+            border-bottom: 3px solid #333;
+            padding-bottom: 20px;
+            margin-bottom: 40px;
+        }
+        .course-info {
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 10px;
+        }
+        h1 {
+            font-size: 32px;
+            font-weight: bold;
+            margin: 20px 0;
+            color: #000;
+        }
+        h2 {
+            font-size: 24px;
+            font-weight: bold;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            color: #000;
+            border-bottom: 2px solid #666;
+            padding-bottom: 8px;
+        }
+        h3 {
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            color: #111;
+        }
+        h4 {
+            font-size: 18px;
+            font-weight: bold;
+            margin-top: 25px;
+            margin-bottom: 12px;
+            color: #222;
+            font-style: italic;
+        }
+        p {
+            text-align: justify;
+            margin-bottom: 15px;
+            text-indent: 30px;
+        }
+        .no-indent {
+            text-indent: 0;
+        }
+        .figure-container {
+            margin: 30px 0;
+            text-align: center;
+            page-break-inside: avoid;
+        }
+        .figure-container img {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #ccc;
+            padding: 10px;
+            background: white;
+        }
+        .figure-caption {
+            font-size: 14px;
+            font-style: italic;
+            margin-top: 10px;
+            color: #444;
+            text-align: center;
+        }
+        .equation {
+            text-align: center;
+            margin: 25px 0;
+            font-size: 18px;
+            font-family: 'Cambria Math', 'Times New Roman', serif;
+        }
+        .equation-number {
+            float: right;
+            color: #666;
+        }
+        .key-concept {
+            background-color: #e8f4f8;
+            border-left: 5px solid #2196F3;
+            padding: 20px;
+            margin: 25px 0;
+            font-style: italic;
+        }
+        .example-box {
+            background-color: #fff9e6;
+            border: 2px solid #ffb74d;
+            padding: 20px;
+            margin: 25px 0;
+            page-break-inside: avoid;
+        }
+        .example-title {
+            font-weight: bold;
+            font-size: 18px;
+            margin-bottom: 15px;
+            color: #e65100;
+        }
+        .checkpoint {
+            background-color: #f0f0f0;
+            border: 2px dashed #666;
+            padding: 15px;
+            margin: 25px 0;
+        }
+        .checkpoint-title {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            background: white;
+        }
+        th, td {
+            border: 1px solid #999;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #e0e0e0;
+            font-weight: bold;
+        }
+        .problem-set {
+            background-color: #f5f5f5;
+            padding: 20px;
+            margin: 30px 0;
+            border-radius: 5px;
+        }
+        .problem-set h4 {
+            color: #d32f2f;
+            font-style: normal;
+        }
+        ul, ol {
+            margin-left: 50px;
+            margin-bottom: 15px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        .instructor-info {
+            font-size: 16px;
+            font-weight: bold;
+            color: #1976d2;
+        }
+        .page-break {
+            page-break-after: always;
+        }
+        @media print {
+            body {
+                background-color: white;
+                padding: 20px;
+            }
+            .page-break {
+                page-break-after: always;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="course-info">APPLIED PHYSICS FOR COMPUTER SCIENCE &amp; AI</div>
+        <div class="course-info">First Semester | Undergraduate Level</div>
+        <div class="instructor-info">Instructor: Dr. Irfan Toqeer</div>
+        <h1>CHAPTER 1<br>INTRODUCTION TO ELECTROSTATICS</h1>
+    </div>
+
+    <h2>1-1 WHAT IS ELECTROSTATICS?</h2>
+    
+    <p class="no-indent">The word "electric" is derived from the Greek word <i>elektron</i>, meaning amber. The ancient Greeks discovered around 600 B.C. that when amber was rubbed with cloth, it could attract light objects such as straw or feathers. This mysterious force, seemingly different from gravity, represented humanity's first encounter with what we now call electricity.</p>
+    
+    <p>For more than two millennia, electrical phenomena remained curiosities—interesting parlor tricks but nothing more. It wasn't until the 17th and 18th centuries that scientists began systematic investigations of electrical effects. Today, electricity forms the foundation of modern technology. Every computer, every smartphone, every artificial intelligence system relies fundamentally on the manipulation of electric charge. For computer science and AI students, understanding electrostatics is not merely academic—it provides insight into the physical principles that make digital computation possible.</p>
+    
+    <p><b>Electrostatics</b> is the branch of physics that deals with electric charges at rest. Unlike current electricity, where charges are in motion through conductors, electrostatics concerns itself with stationary charge distributions and the forces they exert on one another. The fundamental questions of electrostatics are: What is electric charge? How do charges interact? What patterns govern these interactions?</p>
+
+    <div class="key-concept">
+        <strong>KEY CONCEPT:</strong> Electrostatics studies electric charges at rest and the forces between them. All electrical phenomena, from lightning to computer processors, ultimately derive from the basic principles of electrostatics.
+    </div>
+
+    <h2>1-2 ELECTRIC CHARGE</h2>
+
+    <h3>1-2a The Nature of Electric Charge</h3>
+
+    <p class="no-indent">Electric charge is a fundamental property of matter, just as mass is a fundamental property. While we cannot see charge directly, we observe its effects through the forces it creates. Experimental observations reveal several crucial facts about electric charge:</p>
+
+    <p class="no-indent" style="margin-top: 20px;"><b>1. There are two types of electric charge.</b> Benjamin Franklin, in the 18th century, proposed naming these two types "positive" and "negative." This was an arbitrary choice, but it has persisted. We now know that protons carry positive charge and electrons carry negative charge.</p>
+
+    <p><b>2. Like charges repel; unlike charges attract.</b> This is the most fundamental law of electrical interaction. Two positive charges pushed close together will experience a mutual repulsion. A positive charge and a negative charge will attract each other. Two negative charges will repel. This principle underlies all electrical phenomena.</p>
+
+    <p><b>3. Charge is conserved.</b> The total electric charge in an isolated system never changes. Charge cannot be created or destroyed; it can only be transferred from one object to another. This conservation law is one of the most fundamental principles in physics.</p>
+
+    <p><b>4. Charge is quantized.</b> Electric charge comes in discrete packets. The magnitude of the smallest observable charge is that of an electron or proton. All observable charges are integer multiples of this fundamental unit.</p>
+
+    <div class="figure-container">
+        <img id="fig-electroscope" src="1-1.png" alt="Electroscope" style="max-width: 300px;">
+        <div class="figure-caption">Figure 1-1: An electroscope, a classical instrument for detecting electric charge. When a charged object touches the metal ball, charge distributes through the device, causing the leaves to repel due to like charges.</div>
+    </div>
+
+    <h3>1-2b Atomic Structure and Charge</h3>
+
+    <p class="no-indent">To understand electric charge at a deeper level, we must examine the atomic structure of matter. Every atom consists of a dense nucleus surrounded by a cloud of electrons. The nucleus contains protons (positively charged) and neutrons (electrically neutral). The electrons carry negative charge and orbit the nucleus.</p>
+
+    <p>In a neutral atom, the number of protons equals the number of electrons, so the total charge is zero. When an atom loses one or more electrons, it becomes positively charged (called a positive ion or cation). When an atom gains electrons, it becomes negatively charged (called a negative ion or anion).</p>
+
+    <p>The electron has a charge of magnitude <i>e</i> = 1.602 × 10<sup>-19</sup> C, where C stands for coulomb, the SI unit of charge. The proton has a charge of exactly +<i>e</i>, and the neutron has zero charge. This remarkable fact—that the proton and electron have exactly equal and opposite charges—is crucial for the electrical neutrality of bulk matter.</p>
+
+    <div class="figure-container">
+        <img id="fig-atom" src="1-2.png" alt="Atomic structure" style="max-width: 280px;">
+        <div class="figure-caption">Figure 1-2: Simplified atomic structure showing the nucleus (containing protons and neutrons) surrounded by electron orbits. Protons carry positive charge (+e), electrons carry negative charge (-e), and neutrons are electrically neutral.</div>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Particle</th>
+                <th>Mass (kg)</th>
+                <th>Charge (C)</th>
+                <th>Charge (in units of e)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Electron</td>
+                <td>9.109 × 10<sup>-31</sup></td>
+                <td>-1.602 × 10<sup>-19</sup></td>
+                <td>-1</td>
+            </tr>
+            <tr>
+                <td>Proton</td>
+                <td>1.673 × 10<sup>-27</sup></td>
+                <td>+1.602 × 10<sup>-19</sup></td>
+                <td>+1</td>
+            </tr>
+            <tr>
+                <td>Neutron</td>
+                <td>1.675 × 10<sup>-27</sup></td>
+                <td>0</td>
+                <td>0</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>1-3 QUANTIZATION OF CHARGE</h2>
+
+    <p class="no-indent">One of the most profound discoveries in physics is that electric charge is <b>quantized</b>—it exists only in discrete amounts, never in arbitrary continuous values. This stands in contrast to properties like mass or length, which (classically) can take on any value.</p>
+
+    <p>The elementary charge <i>e</i> = 1.602 × 10<sup>-19</sup> C is the fundamental unit of charge. Any observable charge <i>Q</i> must be an integer multiple of this elementary charge:</p>
+
+    <div class="equation">
+        <i>Q</i> = <i>ne</i>
+        <span class="equation-number">(1-1)</span>
+    </div>
+
+    <p class="no-indent">where <i>n</i> is an integer (positive, negative, or zero). This equation expresses the quantization of charge.</p>
+
+    <p>For example, an object cannot have a charge of 2.5<i>e</i> or 0.73<i>e</i>. It can only have charges of 0, ±<i>e</i>, ±2<i>e</i>, ±3<i>e</i>, and so forth. In macroscopic objects, <i>n</i> is usually an enormous number. A typical charged object might have <i>n</i> ~ 10<sup>10</sup> or larger, making the discrete nature of charge difficult to observe directly.</p>
+
+    <h3>1-3a Historical Discovery</h3>
+
+    <p class="no-indent">The quantization of charge was first demonstrated experimentally by Robert A. Millikan in his famous oil-drop experiment (1909-1913). Millikan suspended tiny oil droplets in an electric field and measured their charges. He found that the charges were always integer multiples of a fundamental value, which we now identify as the electronic charge <i>e</i>.</p>
+
+    <div class="figure-container">
+        <img id="fig-millikan" src="1-3.png" alt="Millikan's oil drop experiment" style="max-width: 400px;">
+        <div class="figure-caption">Figure 1-3: Schematic of Millikan's oil-drop experiment. Charged oil droplets are suspended between parallel plates by balancing gravitational and electric forces. By measuring the droplet motion, Millikan determined that charge is quantized.</div>
+    </div>
+
+    <h3>1-3b Quarks and Fractional Charge</h3>
+
+    <p class="no-indent">In the 1960s, physicists proposed that protons and neutrons are composed of more fundamental particles called <b>quarks</b>. Quarks carry fractional electric charges: either +2<i>e</i>/3 or -<i>e</i>/3. However, quarks cannot exist in isolation—they are always bound together in groups (such as three quarks forming a proton or neutron).</p>
+
+    <p>A proton consists of two "up" quarks (charge +2<i>e</i>/3 each) and one "down" quark (charge -<i>e</i>/3), giving a total charge of:</p>
+
+    <div class="equation">
+        <i>Q</i><sub>proton</sub> = 2(+2<i>e</i>/3) + (-<i>e</i>/3) = +<i>e</i>
+    </div>
+
+    <p class="no-indent">Similarly, a neutron consists of one up quark and two down quarks:</p>
+
+    <div class="equation">
+        <i>Q</i><sub>neutron</sub> = (+2<i>e</i>/3) + 2(-<i>e</i>/3) = 0
+    </div>
+
+    <p>While quarks have fractional charges, they never appear as free particles. All observable objects have charges that are integer multiples of <i>e</i>, confirming Equation 1-1 for practical purposes.</p>
+
+    <div class="example-box">
+        <div class="example-title">EXAMPLE 1-1: Quantization in Practice</div>
+        <p class="no-indent"><b>Problem:</b> A charged object has an excess of 5.0 × 10<sup>12</sup> electrons. What is its total charge?</p>
+        
+        <p class="no-indent"><b>Solution:</b> Each electron carries a charge of -<i>e</i> = -1.602 × 10<sup>-19</sup> C. The total charge is:</p>
+        
+        <div class="equation">
+            <i>Q</i> = <i>ne</i> = (5.0 × 10<sup>12</sup>)(-1.602 × 10<sup>-19</sup> C)
+        </div>
+        <div class="equation">
+            <i>Q</i> = -8.0 × 10<sup>-7</sup> C = -0.80 μC
+        </div>
+        
+        <p class="no-indent">The negative sign indicates an excess of negative charge (electrons).</p>
+    </div>
+
+    <h2>1-4 CONSERVATION OF CHARGE</h2>
+
+    <p class="no-indent">The <b>law of conservation of charge</b> states that the total electric charge in an isolated system remains constant. This is one of the great conservation laws of physics, alongside conservation of energy and conservation of momentum.</p>
+
+    <div class="key-concept">
+        <strong>LAW OF CONSERVATION OF CHARGE:</strong> The algebraic sum of all electric charges in any closed system is constant. Charge can be transferred from one body to another, but it cannot be created or destroyed.
+    </div>
+
+    <h3>1-4a Understanding Conservation</h3>
+
+    <p class="no-indent">What does conservation of charge mean in practice? Consider a few examples:</p>
+
+    <p class="no-indent" style="margin-top: 20px;"><b>Example 1: Charging by friction.</b> When you rub a glass rod with silk, the rod becomes positively charged and the silk becomes negatively charged. Electrons have transferred from the glass to the silk. The glass has lost negative charge (becoming positive), while the silk has gained an equal amount of negative charge. The total charge of the system (rod + silk) remains zero.</p>
+
+    <p><b>Example 2: Pair production.</b> In high-energy physics, a photon (which has zero charge) can create an electron-positron pair. The electron has charge -<i>e</i> and the positron has charge +<i>e</i>. The total charge before (0) equals the total charge after (−<i>e</i> + <i>e</i> = 0). Charge is conserved.</p>
+
+    <p><b>Example 3: Beta decay.</b> In radioactive beta decay, a neutron transforms into a proton, an electron, and an antineutrino:
+    
+    </p><div class="equation">
+        n → p + e<sup>-</sup> + ν̄
+    </div>
+    
+    <p class="no-indent">Before decay: charge = 0 (neutron is neutral). After decay: charge = +<i>e</i> (proton) + (−<i>e</i>) (electron) + 0 (antineutrino) = 0. Again, charge is conserved.</p>
+
+    <h3>1-4b Implications of Charge Conservation</h3>
+
+    <p class="no-indent">Charge conservation has profound implications:</p>
+
+    <p class="no-indent" style="margin-top: 15px;">1. <b>Stability of matter:</b> An isolated electron cannot spontaneously disappear or decay. Such a process would violate charge conservation.</p>
+
+    <p>2. <b>Electric current:</b> In a circuit, the current flowing into any junction must equal the current flowing out (Kirchhoff's current law). This follows from charge conservation—charge cannot accumulate indefinitely at a point.</p>
+
+    <p>3. <b>Electromagnetic radiation:</b> The equations governing electromagnetic fields (Maxwell's equations) incorporate charge conservation as a fundamental principle.</p>
+
+    <div class="checkpoint">
+        <div class="checkpoint-title">CHECKPOINT 1:</div>
+        <p class="no-indent">Two identical metal spheres, A and B, are initially neutral. Sphere A is given a charge of +6<i>e</i>. Then the two spheres are brought into contact and separated. What is the final charge on each sphere?</p>
+        <p class="no-indent" style="margin-top: 10px;"><b>Answer:</b> Each sphere will have a charge of +3<i>e</i>. When identical conductors touch, charge distributes equally between them. Total charge must remain +6<i>e</i> (conservation), so each gets half.</p>
+    </div>
+
+    <h2>1-5 COULOMB'S LAW</h2>
+
+    <p class="no-indent">Having established what electric charge is, we now turn to the question: How do charges interact? The answer is provided by <b>Coulomb's law</b>, discovered by Charles-Augustin de Coulomb in 1785 through careful experiments using a torsion balance.</p>
+
+    <h3>1-5a Statement of Coulomb's Law</h3>
+
+    <p class="no-indent">Coulomb's law gives the electric force between two point charges (charges whose size is negligibly small compared to the distance between them). Consider two point charges <i>q</i><sub>1</sub> and <i>q</i><sub>2</sub> separated by a distance <i>r</i>. The magnitude of the electric force that each charge exerts on the other is:</p>
+
+    <div class="equation">
+        <i>F</i> = <i>k</i> |<i>q</i><sub>1</sub><i>q</i><sub>2</sub>| / <i>r</i><sup>2</sup>
+        <span class="equation-number">(1-2)</span>
+    </div>
+
+    <p class="no-indent">where <i>k</i> is the Coulomb constant:</p>
+
+    <div class="equation">
+        <i>k</i> = 8.99 × 10<sup>9</sup> N·m<sup>2</sup>/C<sup>2</sup> ≈ 9.0 × 10<sup>9</sup> N·m<sup>2</sup>/C<sup>2</sup>
+        <span class="equation-number">(1-3)</span>
+    </div>
+
+    <p>The Coulomb constant is often written in terms of another constant, ε<sub>0</sub>, called the <b>permittivity of free space</b>:</p>
+
+    <div class="equation">
+        <i>k</i> = 1/(4πε<sub>0</sub>)
+        <span class="equation-number">(1-4)</span>
+    </div>
+
+    <p class="no-indent">where ε<sub>0</sub> = 8.85 × 10<sup>-12</sup> C<sup>2</sup>/(N·m<sup>2</sup>). Using this notation, Coulomb's law becomes:</p>
+
+    <div class="equation">
+        <i>F</i> = (1/4πε<sub>0</sub>) |<i>q</i><sub>1</sub><i>q</i><sub>2</sub>| / <i>r</i><sup>2</sup>
+        <span class="equation-number">(1-5)</span>
+    </div>
+
+    <div class="figure-container">
+        <img id="fig-coulomb" src="1-4.png" alt="Coulomb's Law diagram" style="max-width: 450px;">
+        <div class="figure-caption">Figure 1-4: Coulomb's law describes the force between two point charges. Like charges (both positive or both negative) repel, while unlike charges attract. The force acts along the line connecting the charges.</div>
+    </div>
+
+    <h3>1-5b Understanding Coulomb's Law</h3>
+
+    <p class="no-indent">Let us examine the key features of Coulomb's law:</p>
+
+    <p class="no-indent" style="margin-top: 15px;"><b>1. Inverse-square dependence:</b> The force is proportional to 1/<i>r</i><sup>2</sup>. If you double the distance between charges, the force decreases by a factor of four. If you triple the distance, the force decreases by a factor of nine. This inverse-square law is identical to Newton's law of gravitation.</p>
+
+    <p><b>2. Product of charges:</b> The force is proportional to the product <i>q</i><sub>1</sub><i>q</i><sub>2</sub>. If either charge doubles, the force doubles. If both charges double, the force quadruples.</p>
+
+    <p><b>3. Direction of force:</b> The force acts along the line joining the two charges. If the charges have the same sign (both positive or both negative), the force is repulsive—each charge pushes the other away. If the charges have opposite signs, the force is attractive—the charges pull toward each other.</p>
+
+    <p><b>4. Absolute values:</b> Equation 1-2 uses absolute values, so it always gives a positive number for the magnitude of force. The direction (attractive or repulsive) is determined by the signs of the charges.</p>
+
+    <h3>1-5c Vector Form of Coulomb's Law</h3>
+
+    <p class="no-indent">For a complete description, we need to express Coulomb's law as a vector equation. Let <b>F</b><sub>12</sub> be the force that charge <i>q</i><sub>1</sub> exerts on charge <i>q</i><sub>2</sub>. In vector form:</p>
+
+    <div class="equation">
+        <b>F</b><sub>12</sub> = <i>k</i> (<i>q</i><sub>1</sub><i>q</i><sub>2</sub>/<i>r</i><sup>2</sup>) <b>r̂</b><sub>12</sub>
+        <span class="equation-number">(1-6)</span>
+    </div>
+
+    <p class="no-indent">where <b>r̂</b><sub>12</sub> is a unit vector pointing from <i>q</i><sub>1</sub> toward <i>q</i><sub>2</sub>. This equation automatically handles the sign: if <i>q</i><sub>1</sub> and <i>q</i><sub>2</sub> have the same sign, <b>F</b><sub>12</sub> points away from <i>q</i><sub>1</sub> (repulsion). If they have opposite signs, <b>F</b><sub>12</sub> points toward <i>q</i><sub>1</sub> (attraction).</p>
+
+    <p>By Newton's third law, the force <b>F</b><sub>21</sub> that <i>q</i><sub>2</sub> exerts on <i>q</i><sub>1</sub> is equal in magnitude and opposite in direction: <b>F</b><sub>21</sub> = -<b>F</b><sub>12</sub>.</p>
+
+    <h3>1-5d Comparison with Gravitation</h3>
+
+    <p class="no-indent">Coulomb's law bears a striking resemblance to Newton's law of universal gravitation:</p>
+
+    <div class="equation">
+        <i>F</i><sub>grav</sub> = <i>G</i> <i>m</i><sub>1</sub><i>m</i><sub>2</sub> / <i>r</i><sup>2</sup>
+        <span class="equation-number">(1-7)</span>
+    </div>
+
+    <p class="no-indent">where <i>G</i> = 6.67 × 10<sup>-11</sup> N·m<sup>2</sup>/kg<sup>2</sup> is the gravitational constant. Both forces follow an inverse-square law and depend on the product of intrinsic properties (charge for electric force, mass for gravitational force).</p>
+
+    <p>However, there are crucial differences:</p>
+
+    <p class="no-indent" style="margin-top: 15px;">1. <b>Strength:</b> The electric force is enormously stronger than the gravitational force. For an electron and proton, the electric force is about 10<sup>39</sup> times stronger than the gravitational force!</p>
+
+    <p>2. <b>Sign:</b> Gravity is always attractive (masses attract). Electric forces can be either attractive or repulsive depending on the signs of the charges.</p>
+
+    <p>3. <b>Shielding:</b> Electric forces can be shielded by placing conductors between charges. Gravity cannot be shielded.</p>
+
+    <div class="example-box">
+        <div class="example-title">EXAMPLE 1-2: Force Between Two Charges</div>
+        <p class="no-indent"><b>Problem:</b> Two point charges <i>q</i><sub>1</sub> = +3.0 μC and <i>q</i><sub>2</sub> = -4.0 μC are separated by a distance of 0.50 m. (a) What is the magnitude of the force between them? (b) Is the force attractive or repulsive?</p>
+        
+        <p class="no-indent"><b>Solution:</b></p>
+        <p class="no-indent">(a) Convert charges to coulombs: <i>q</i><sub>1</sub> = 3.0 × 10<sup>-6</sup> C, <i>q</i><sub>2</sub> = -4.0 × 10<sup>-6</sup> C</p>
+        
+        <div class="equation" style="text-align: left; margin-left: 40px;">
+            <i>F</i> = <i>k</i>|<i>q</i><sub>1</sub><i>q</i><sub>2</sub>|/<i>r</i><sup>2</sup><br>
+            = (9.0 × 10<sup>9</sup>) × (12.0 × 10<sup>-12</sup>) / 0.25<br>
+            = 0.43 N
+        </div>
+        
+        <p class="no-indent">(b) Since the charges have opposite signs (one positive, one negative), the force is <b>attractive</b>.</p>
+        
+        <p class="no-indent"><b>Note:</b> This is a fairly large force for such small charges, demonstrating the strength of the electric force.</p>
+    </div>
+
+    <div class="checkpoint">
+        <div class="checkpoint-title">CHECKPOINT 2:</div>
+        <p class="no-indent">If the distance between two point charges is tripled, by what factor does the electric force between them change?</p>
+        <p class="no-indent" style="margin-top: 10px;"><b>Answer:</b> The force decreases by a factor of 9. Since <i>F</i> ∝ 1/<i>r</i><sup>2</sup>, tripling <i>r</i> makes <i>r</i><sup>2</sup> nine times larger, reducing <i>F</i> to 1/9 of its original value.</p>
+    </div>
+
+    <h2>1-6 SUPERPOSITION PRINCIPLE</h2>
+
+    <p class="no-indent">Real-world situations often involve more than two charges. How do we calculate the total force on a charge when multiple other charges are present? The answer is provided by the <b>principle of superposition</b>.</p>
+
+    <div class="key-concept">
+        <strong>PRINCIPLE OF SUPERPOSITION:</strong> The total electric force on a charge due to multiple other charges is the vector sum of the individual forces from each charge, calculated as if the other charges were absent.
+    </div>
+
+    <p>Mathematically, if charges <i>q</i><sub>2</sub>, <i>q</i><sub>3</sub>, ..., <i>q</i><sub>n</sub> exert forces <b>F</b><sub>12</sub>, <b>F</b><sub>13</sub>, ..., <b>F</b><sub>1n</sub> on charge <i>q</i><sub>1</sub>, then the total force on <i>q</i><sub>1</sub> is:</p>
+
+    <div class="equation">
+        <b>F</b><sub>total</sub> = <b>F</b><sub>12</sub> + <b>F</b><sub>13</sub> + ... + <b>F</b><sub>1n</sub> = Σ<b>F</b><sub>1i</sub>
+        <span class="equation-number">(1-8)</span>
+    </div>
+
+    <p class="no-indent">This is a <i>vector</i> sum, meaning we must account for both magnitude and direction of each force.</p>
+
+    <h3>1-6a Strategy for Solving Superposition Problems</h3>
+
+    <p class="no-indent">When solving problems involving multiple charges:</p>
+
+    <p class="no-indent" style="margin-top: 15px;"><b>Step 1:</b> Draw a clear diagram showing all charges and their positions.</p>
+
+    <p><b>Step 2:</b> Identify the charge on which you're calculating the force (call it the "test charge").</p>
+
+    <p><b>Step 3:</b> Calculate the force from each other charge on the test charge using Coulomb's law. Determine both magnitude and direction.</p>
+
+    <p><b>Step 4:</b> Resolve each force into x and y components (or use other convenient coordinates).</p>
+
+    <p><b>Step 5:</b> Sum all x-components to get <i>F</i><sub>x</sub>, and all y-components to get <i>F</i><sub>y</sub>.</p>
+
+    <p><b>Step 6:</b> Find the magnitude and direction of the total force: <i>F</i> = √(<i>F</i><sub>x</sub><sup>2</sup> + <i>F</i><sub>y</sub><sup>2</sup>) and θ = tan<sup>-1</sup>(<i>F</i><sub>y</sub>/<i>F</i><sub>x</sub>).</p>
+
+    <div class="example-box">
+        <div class="example-title">EXAMPLE 1-3: Three Charges in a Line</div>
+        <p class="no-indent"><b>Problem:</b> Three point charges lie along a straight line. Charge <i>q</i><sub>1</sub> = +5.0 μC is at the origin, charge <i>q</i><sub>2</sub> = -3.0 μC is at <i>x</i> = 3.0 m, and charge <i>q</i><sub>3</sub> = +2.0 μC is at <i>x</i> = 5.0 m. Find the net electric force on <i>q</i><sub>2</sub>.</p>
+        
+        <p class="no-indent"><b>Solution:</b></p>
+        <p class="no-indent">We need to find the force on <i>q</i><sub>2</sub> due to <i>q</i><sub>1</sub> and <i>q</i><sub>3</sub>.</p>
+        
+        <p class="no-indent"><b>Force from <i>q</i><sub>1</sub> on <i>q</i><sub>2</sub>:</b><br>
+        Distance: <i>r</i><sub>12</sub> = 3.0 m<br>
+        Since <i>q</i><sub>1</sub> is positive and <i>q</i><sub>2</sub> is negative, the force is attractive (toward the left, negative <i>x</i>-direction).</p>
+        
+        <div class="equation" style="text-align: left; margin-left: 40px;">
+            <i>F</i><sub>12</sub> = <i>k</i>|<i>q</i><sub>1</sub><i>q</i><sub>2</sub>|/<i>r</i><sub>12</sub><sup>2</sup><br>
+            = (9.0 × 10<sup>9</sup>)(5.0 × 10<sup>-6</sup>)(3.0 × 10<sup>-6</sup>) / (3.0)<sup>2</sup><br>
+            = 0.015 N (toward left, so <i>F</i><sub>12</sub> = -0.015 N in <i>x</i>-direction)
+        </div>
+        
+        <p class="no-indent"><b>Force from <i>q</i><sub>3</sub> on <i>q</i><sub>2</sub>:</b><br>
+        Distance: <i>r</i><sub>32</sub> = 2.0 m<br>
+        Since <i>q</i><sub>3</sub> is positive and <i>q</i><sub>2</sub> is negative, the force is attractive (toward the right, positive <i>x</i>-direction).</p>
+        
+        <div class="equation" style="text-align: left; margin-left: 40px;">
+            <i>F</i><sub>32</sub> = <i>k</i>|<i>q</i><sub>3</sub><i>q</i><sub>2</sub>|/<i>r</i><sub>32</sub><sup>2</sup><br>
+            = (9.0 × 10<sup>9</sup>)(2.0 × 10<sup>-6</sup>)(3.0 × 10<sup>-6</sup>) / (2.0)<sup>2</sup><br>
+            = 0.0135 N (toward right, so <i>F</i><sub>32</sub> = +0.0135 N)
+        </div>
+        
+        <p class="no-indent"><b>Net force:</b></p>
+        <div class="equation" style="text-align: left; margin-left: 40px;">
+            <i>F</i><sub>net</sub> = <i>F</i><sub>12</sub> + <i>F</i><sub>32</sub> = -0.015 + 0.0135 = -0.0015 N
+        </div>
+        
+        <p class="no-indent">The net force is 0.0015 N toward the left (negative <i>x</i>-direction).</p>
+    </div>
+
+    <div class="example-box">
+        <div class="example-title">EXAMPLE 1-4: Three Charges at Corners of a Triangle</div>
+        <p class="no-indent"><b>Problem:</b> Three charges are arranged at the corners of a right triangle. Charge <i>q</i><sub>1</sub> = +4.0 μC is at the origin, <i>q</i><sub>2</sub> = -3.0 μC is at (3.0 m, 0), and <i>q</i><sub>3</sub> = +2.0 μC is at (0, 4.0 m). Find the net force on <i>q</i><sub>1</sub>.</p>
+        
+        <p class="no-indent"><b>Solution:</b></p>
+        <p class="no-indent"><b>Force from <i>q</i><sub>2</sub> on <i>q</i><sub>1</sub>:</b><br>
+        Distance: <i>r</i><sub>21</sub> = 3.0 m (along <i>x</i>-axis)<br>
+        Charges have opposite signs → attractive force (toward +<i>x</i> direction)</p>
+        
+        <div class="equation" style="text-align: left; margin-left: 40px;">
+            <i>F</i><sub>21</sub> = (9.0 × 10<sup>9</sup>)(4.0 × 10<sup>-6</sup>)(3.0 × 10<sup>-6</sup>) / (3.0)<sup>2</sup><br>
+            = 0.012 N in +<i>x</i> direction<br>
+            Components: <i>F</i><sub>21x</sub> = +0.012 N, <i>F</i><sub>21y</sub> = 0
+        </div>
+        
+        <p class="no-indent"><b>Force from <i>q</i><sub>3</sub> on <i>q</i><sub>1</sub>:</b><br>
+        Distance: <i>r</i><sub>31</sub> = 4.0 m (along <i>y</i>-axis)<br>
+        Both charges positive → repulsive force (toward -<i>y</i> direction)</p>
+        
+        <div class="equation" style="text-align: left; margin-left: 40px;">
+            <i>F</i><sub>31</sub> = (9.0 × 10<sup>9</sup>)(4.0 × 10<sup>-6</sup>)(2.0 × 10<sup>-6</sup>) / (4.0)<sup>2</sup><br>
+            = 0.0045 N in -<i>y</i> direction<br>
+            Components: <i>F</i><sub>31x</sub> = 0, <i>F</i><sub>31y</sub> = -0.0045 N
+        </div>
+        
+        <p class="no-indent"><b>Net force components:</b></p>
+        <div class="equation" style="text-align: left; margin-left: 40px;">
+            <i>F</i><sub>x</sub> = 0.012 N<br>
+            <i>F</i><sub>y</sub> = -0.0045 N
+        </div>
+        
+        <p class="no-indent"><b>Magnitude and direction:</b></p>
+        <div class="equation" style="text-align: left; margin-left: 40px;">
+            <i>F</i> = √(<i>F</i><sub>x</sub><sup>2</sup> + <i>F</i><sub>y</sub><sup>2</sup>) = √(0.012<sup>2</sup> + 0.0045<sup>2</sup>) = 0.013 N<br>
+            θ = tan<sup>-1</sup>(<i>F</i><sub>y</sub>/<i>F</i><sub>x</sub>) = tan<sup>-1</sup>(-0.0045/0.012) = -21° (below +<i>x</i> axis)
+        </div>
+    </div>
+
+    <h2>1-7 PROBLEM-SOLVING STRATEGIES</h2>
+
+    <p class="no-indent">Electrostatics problems require systematic thinking and careful attention to signs and directions. Here are some general strategies:</p>
+
+    <h3>1-7a Drawing Diagrams</h3>
+
+    <p class="no-indent">Always begin with a clear, labeled diagram. Show:</p>
+    <ul>
+        <li>All charges with their magnitudes and signs</li>
+        <li>Coordinate axes</li>
+        <li>Distances between charges</li>
+        <li>Force vectors (with arrows indicating direction)</li>
+    </ul>
+
+    <h3>1-7b Signs and Magnitudes</h3>
+
+    <p class="no-indent">Be systematic about signs:</p>
+    <ul>
+        <li>Use Coulomb's law with absolute values to find force <i>magnitudes</i></li>
+        <li>Determine force <i>directions</i> by thinking physically: like charges repel, unlike charges attract</li>
+        <li>Assign positive/negative signs to force components based on your coordinate system</li>
+    </ul>
+
+    <h3>1-7c Component Method</h3>
+
+    <p class="no-indent">For problems with multiple charges:</p>
+    <ul>
+        <li>Calculate each individual force</li>
+        <li>Resolve into components along coordinate axes</li>
+        <li>Sum components separately: Σ<i>F</i><sub>x</sub> and Σ<i>F</i><sub>y</sub></li>
+        <li>Combine to find resultant magnitude and direction</li>
+    </ul>
+
+    <h3>1-7d Checking Your Answer</h3>
+
+    <p class="no-indent">Always check whether your answer makes physical sense:</p>
+    <ul>
+        <li>Does the force direction agree with attraction/repulsion?</li>
+        <li>Are the units correct (force should be in newtons)?</li>
+        <li>Is the magnitude reasonable?</li>
+        <li>What happens in limiting cases (e.g., if one charge → 0, force → 0)?</li>
+    </ul>
+
+    <h2>1-8 APPLICATIONS AND EXAMPLES</h2>
+
+    <div class="example-box">
+        <div class="example-title">EXAMPLE 1-5: Charge Distribution on a Line</div>
+        <p class="no-indent"><b>Problem:</b> Four charges are arranged along the <i>x</i>-axis: +<i>Q</i> at <i>x</i> = -<i>d</i>, +2<i>Q</i> at <i>x</i> = 0, +<i>Q</i> at <i>x</i> = +<i>d</i>, and a test charge +<i>q</i> at <i>x</i> = 2<i>d</i>. Find the net force on the test charge.</p>
+        
+        <p class="no-indent"><b>Solution:</b> All forces are along the <i>x</i>-axis. We calculate each force and add algebraically (taking rightward as positive).</p>
+        
+        <p class="no-indent"><b>From charge at <i>x</i> = -<i>d</i>:</b></p>
+        <div class="equation" style="text-align: left; margin-left: 40px;">
+            Distance = 3<i>d</i>, same sign → repulsion (rightward)<br>
+            <i>F</i><sub>1</sub> = +<i>kQq</i>/(3<i>d</i>)<sup>2</sup> = +<i>kQq</i>/(9<i>d</i><sup>2</sup>)
+        </div>
+        
+        <p class="no-indent"><b>From charge at <i>x</i> = 0:</b></p>
+        <div class="equation" style="text-align: left; margin-left: 40px;">
+            Distance = 2<i>d</i>, same sign → repulsion (rightward)<br>
+            <i>F</i><sub>2</sub> = +<i>k</i>(2<i>Q</i>)<i>q</i>/(2<i>d</i>)<sup>2</sup> = +<i>kQq</i>/(2<i>d</i><sup>2</sup>)
+        </div>
+        
+        <p class="no-indent"><b>From charge at <i>x</i> = +<i>d</i>:</b></p>
+        <div class="equation" style="text-align: left; margin-left: 40px;">
+            Distance = <i>d</i>, same sign → repulsion (rightward)<br>
+            <i>F</i><sub>3</sub> = +<i>kQq</i>/<i>d</i><sup>2</sup>
+        </div>
+        
+        <p class="no-indent"><b>Net force:</b></p>
+        <div class="equation" style="text-align: left; margin-left: 40px;">
+            <i>F</i><sub>net</sub> = <i>F</i><sub>1</sub> + <i>F</i><sub>2</sub> + <i>F</i><sub>3</sub><br>
+            = <i>kQq</i>/<i>d</i><sup>2</sup> [1/9 + 1/2 + 1]<br>
+            = <i>kQq</i>/<i>d</i><sup>2</sup> [(2 + 9 + 18)/18]<br>
+            = (29/18)(<i>kQq</i>/<i>d</i><sup>2</sup>) in the +<i>x</i> direction
+        </div>
+    </div>
+
+    <div class="example-box">
+        <div class="example-title">EXAMPLE 1-6: Balancing Forces</div>
+        <p class="no-indent"><b>Problem:</b> Two charges, <i>q</i><sub>1</sub> = +8.0 μC and <i>q</i><sub>2</sub> = -2.0 μC, are separated by 60 cm. Where should a third charge <i>q</i><sub>3</sub> = +3.0 μC be placed so that the net force on it is zero?</p>
+        
+        <p class="no-indent"><b>Solution:</b> For the net force to be zero, the forces from <i>q</i><sub>1</sub> and <i>q</i><sub>2</sub> must be equal in magnitude and opposite in direction.</p>
+        
+        <p class="no-indent">Since <i>q</i><sub>1</sub> is positive and larger, <i>q</i><sub>3</sub> (also positive) will be repelled more strongly by <i>q</i><sub>1</sub>. For balance, <i>q</i><sub>3</sub> must be closer to <i>q</i><sub>2</sub> (the smaller charge in magnitude).</p>
+        
+        <p class="no-indent">Also, <i>q</i><sub>3</sub> is repelled by <i>q</i><sub>1</sub> and attracted to <i>q</i><sub>2</sub>. For these forces to be opposite, <i>q</i><sub>3</sub> must be on the line between <i>q</i><sub>1</sub> and <i>q</i><sub>2</sub>, beyond <i>q</i><sub>2</sub> (to the right of <i>q</i><sub>2</sub> if <i>q</i><sub>1</sub> is on the left).</p>
+        
+        <p class="no-indent">Let <i>q</i><sub>3</sub> be at distance <i>x</i> from <i>q</i><sub>2</sub>. Then it's at distance (0.60 + <i>x</i>) from <i>q</i><sub>1</sub>.</p>
+        
+        <p class="no-indent"><b>Force balance:</b></p>
+        <div class="equation" style="text-align: left; margin-left: 40px;">
+            <i>k</i>|<i>q</i><sub>1</sub><i>q</i><sub>3</sub>|/(0.60 + <i>x</i>)<sup>2</sup> = <i>k</i>|<i>q</i><sub>2</sub><i>q</i><sub>3</sub>|/<i>x</i><sup>2</sup><br>
+            8.0/(0.60 + <i>x</i>)<sup>2</sup> = 2.0/<i>x</i><sup>2</sup><br>
+            8.0<i>x</i><sup>2</sup> = 2.0(0.60 + <i>x</i>)<sup>2</sup><br>
+            4<i>x</i><sup>2</sup> = (0.60 + <i>x</i>)<sup>2</sup><br>
+            2<i>x</i> = 0.60 + <i>x</i><br>
+            <i>x</i> = 0.60 m
+        </div>
+        
+        <p class="no-indent">So <i>q</i><sub>3</sub> should be placed 60 cm to the right of <i>q</i><sub>2</sub>, or 120 cm from <i>q</i><sub>1</sub>.</p>
+    </div>
+
+    <h2>1-9 REVIEW AND SUMMARY</h2>
+
+    <p class="no-indent"><b>Electric Charge</b> is a fundamental property of matter. There are two types: positive and negative. Like charges repel; unlike charges attract.</p>
+
+    <p><b>Quantization of Charge</b> means that charge exists only in discrete amounts. Any observable charge <i>Q</i> is an integer multiple of the elementary charge <i>e</i> = 1.602 × 10<sup>-19</sup> C:</p>
+
+    <div class="equation">
+        <i>Q</i> = <i>ne</i>, where <i>n</i> = 0, ±1, ±2, ±3, ...
+    </div>
+
+    <p><b>Conservation of Charge</b> states that the total charge in an isolated system remains constant. Charge can be transferred but never created or destroyed.</p>
+
+    <p><b>Coulomb's Law</b> gives the electric force between two point charges <i>q</i><sub>1</sub> and <i>q</i><sub>2</sub> separated by distance <i>r</i>:</p>
+
+    <div class="equation">
+        <i>F</i> = <i>k</i>|<i>q</i><sub>1</sub><i>q</i><sub>2</sub>|/<i>r</i><sup>2</sup>
+    </div>
+
+    <p class="no-indent">where <i>k</i> = 8.99 × 10<sup>9</sup> N·m<sup>2</sup>/C<sup>2</sup>. The force acts along the line joining the charges.</p>
+
+    <p><b>Superposition Principle</b> states that the total force on a charge due to multiple other charges is the vector sum of individual forces from each charge.</p>
+
+    <h2>1-10 QUESTIONS AND PROBLEMS</h2>
+
+    <div class="problem-set">
+        <h4>Conceptual Questions</h4>
+        
+        <p class="no-indent"><b>Q1.</b> Can an object have a charge of 2.4<i>e</i>? Why or why not?</p>
+        
+        <p class="no-indent"><b>Q2.</b> If you charge a plastic rod by rubbing it with fur, do you change the rod's mass? Explain.</p>
+        
+        <p class="no-indent"><b>Q3.</b> Two charges attract each other with a force <i>F</i>. If both charges are doubled and the distance is halved, what is the new force?</p>
+        
+        <p class="no-indent"><b>Q4.</b> Explain why charge conservation doesn't mean that the charge on an individual object stays constant.</p>
+        
+        <p class="no-indent"><b>Q5.</b> Three equal positive charges are arranged at the corners of an equilateral triangle. Where should a fourth charge be placed so that the net force on it is zero?</p>
+    </div>
+
+    <div class="problem-set">
+        <h4>Quantization and Conservation Problems</h4>
+        
+        <p class="no-indent"><b>P1.</b> How many electrons must be removed from an electrically neutral object to give it a charge of +1.0 × 10<sup>-6</sup> C?</p>
+        
+        <p class="no-indent"><b>P2.</b> Two identical metal spheres have charges of +6.0 μC and -2.0 μC. They are brought into contact and then separated. What is the final charge on each sphere?</p>
+        
+        <p class="no-indent"><b>P3.</b> A system consists of three charges: +5<i>e</i>, -3<i>e</i>, and +7<i>e</i>. What is the total charge of the system in coulombs?</p>
+    </div>
+
+    <div class="problem-set">
+        <h4>Coulomb's Law Problems</h4>
+        
+        <p class="no-indent"><b>P4.</b> Two point charges <i>q</i><sub>1</sub> = +2.0 μC and <i>q</i><sub>2</sub> = +5.0 μC are separated by 0.30 m. Calculate:
+        <br>(a) The magnitude of the force on each charge
+        <br>(b) Is the force attractive or repulsive?</p>
+        
+        <p class="no-indent"><b>P5.</b> An electron and a proton are separated by 1.0 × 10<sup>-10</sup> m (about one atomic diameter). Calculate:
+        <br>(a) The electric force between them
+        <br>(b) The gravitational force between them
+        <br>(c) The ratio of electric to gravitational force</p>
+        
+        <p class="no-indent"><b>P6.</b> At what distance would the electric force between two electrons equal 1.0 N?</p>
+    </div>
+
+    <div class="problem-set">
+        <h4>Superposition Problems</h4>
+        
+        <p class="no-indent"><b>P7.</b> Three charges are arranged on a line: <i>q</i><sub>1</sub> = +3.0 μC at <i>x</i> = 0, <i>q</i><sub>2</sub> = -5.0 μC at <i>x</i> = 0.40 m, and <i>q</i><sub>3</sub> = +2.0 μC at <i>x</i> = 0.70 m. Find the net force on <i>q</i><sub>2</sub>.</p>
+        
+        <p class="no-indent"><b>P8.</b> Four equal charges <i>Q</i> = +4.0 μC are placed at the corners of a square of side 0.50 m. Calculate the net force on one of the charges.</p>
+        
+        <p class="no-indent"><b>P9.</b> Charges <i>q</i><sub>1</sub> = +3.0 μC and <i>q</i><sub>2</sub> = -3.0 μC are located at (0, 0.30 m) and (0, -0.30 m) respectively. Calculate the net force on a charge <i>q</i><sub>3</sub> = +2.0 μC placed at (0.40 m, 0).</p>
+        
+        <p class="no-indent"><b>P10.</b> A charge <i>q</i><sub>1</sub> = +5.0 μC is at the origin, and a charge <i>q</i><sub>2</sub> = -3.0 μC is at <i>x</i> = 0.80 m. Where on the <i>x</i>-axis should a third charge be placed so that it experiences no net force?</p>
+    </div>
+
+    <div class="problem-set">
+        <h4>Challenge Problems</h4>
+        
+        <p class="no-indent"><b>P11.</b> Three charges form an equilateral triangle: <i>q</i><sub>1</sub> = <i>q</i><sub>2</sub> = +4.0 μC at two vertices, and <i>q</i><sub>3</sub> = -4.0 μC at the third vertex. The side length is 0.60 m. Find the magnitude and direction of the net force on <i>q</i><sub>3</sub>.</p>
+        
+        <p class="no-indent"><b>P12.</b> In a hydrogen atom, the electron orbits the proton at a radius of approximately 5.3 × 10<sup>-11</sup> m. Assuming circular motion, what is the speed of the electron? (Hint: The electric force provides the centripetal acceleration.)</p>
+        
+        <p class="no-indent"><b>P13.</b> Two identical charged spheres suspended by strings of equal length are in equilibrium with the strings making an angle θ with the vertical. Derive an expression for the charge on each sphere in terms of their mass <i>m</i>, the string length <i>L</i>, and the angle θ.</p>
+    </div>
+
+    <h2>KEY EQUATIONS</h2>
+
+    <table style="margin-top: 20px;">
+        <thead>
+            <tr>
+                <th>Concept</th>
+                <th>Equation</th>
+                <th>Notes</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Quantization of Charge</td>
+                <td><i>Q</i> = <i>ne</i></td>
+                <td><i>e</i> = 1.602 × 10<sup>-19</sup> C</td>
+            </tr>
+            <tr>
+                <td>Coulomb's Law</td>
+                <td><i>F</i> = <i>k</i>|<i>q</i><sub>1</sub><i>q</i><sub>2</sub>|/<i>r</i><sup>2</sup><sup>9</sup> N·m<sup>2</sup>/C<sup>2</sup>) × |(3.0 × 10<sup>-6</sup> C)(-4.0 × 10<sup>-6</sup> C)| / (0.50 m)<sup>2</sup><br>
+            = (9.0 × 10</td></tr></tbody></table></body></html>
